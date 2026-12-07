@@ -156,7 +156,7 @@
     {
         "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/SyncStream.cs3",
         "status": 3,
-        "version": 7,
+        "version": 12,
         "name": "SyncStream",
         "internalName": "SyncStream",
         "authors": [
@@ -164,7 +164,7 @@
             "DieGon"
         ],
         "description": "Sincronizza Cloudstream tra dispositivi",
-        "fileSize": 46338,
+        "fileSize": 164249,
         "repositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
         "tvTypes": [
             "Others"
