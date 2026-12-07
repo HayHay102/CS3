@@ -3,6 +3,6 @@
     "description": "https://t.me/cloudstream_extension_vn",
     "manifestVersion": 1,
     "pluginLists": [
-      "https://raw.githubusercontent.com/HayHay102/CS3/refs/heads/main/plugins.json?token=GHSAT0AAAAAADXFN4ZVOVYNP4CVN2ILGYWK2VD6HNA"
+      "https://raw.githubusercontent.com/HayHay102/CS3/refs/heads/main/plugins.json"
     ]
 }
